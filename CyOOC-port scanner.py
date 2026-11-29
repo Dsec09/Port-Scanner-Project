@@ -5,7 +5,7 @@ import socket
 from datetime import datetime
 
 #Creates an application banner
-display = pyfiglet.figlet_format("CyOOC" "\n""Port Scanner")
+display = pyfiglet.figlet_format("Port Scanner")
 print(display)
 
 #User Input for target IP address and Scan option
